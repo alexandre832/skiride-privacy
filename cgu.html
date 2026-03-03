@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conditions Générales d'Utilisation — SkiRide</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #1a1a2e;
+      background: #f8fafc;
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #1565c0, #0d47a1);
+      color: white;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    header .logo { font-size: 48px; margin-bottom: 12px; }
+    header h1 { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+    header p { font-size: 15px; opacity: 0.85; }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.4);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 13px;
+      margin-top: 12px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .toc {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 40px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+    .toc h2 { font-size: 16px; color: #64748b; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .toc ol { padding-left: 20px; }
+    .toc li { margin-bottom: 6px; }
+    .toc a { color: #1565c0; text-decoration: none; font-size: 15px; }
+    .toc a:hover { text-decoration: underline; }
+    section {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 32px 36px;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+    .section-icon {
+      width: 44px; height: 44px;
+      background: #e3f2fd;
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    h2 { font-size: 20px; font-weight: 700; color: #0d47a1; }
+    h3 { font-size: 16px; font-weight: 600; color: #1a1a2e; margin: 20px 0 10px; }
+    p { font-size: 15px; color: #374151; margin-bottom: 12px; }
+    ul, ol { padding-left: 22px; margin-bottom: 12px; }
+    li { font-size: 15px; color: #374151; margin-bottom: 6px; }
+    .highlight {
+      background: #eff6ff;
+      border-left: 4px solid #1565c0;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #1e40af;
+    }
+    .warning {
+      background: #fff7ed;
+      border-left: 4px solid #f97316;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #9a3412;
+    }
+    .danger {
+      background: #fef2f2;
+      border-left: 4px solid #ef4444;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #991b1b;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin: 16px 0;
+    }
+    th {
+      background: #f1f5f9;
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 600;
+      color: #475569;
+      border: 1px solid #e2e8f0;
+    }
+    td {
+      padding: 10px 14px;
+      border: 1px solid #e2e8f0;
+      color: #374151;
+      vertical-align: top;
+    }
+    tr:nth-child(even) td { background: #f8fafc; }
+    .tag {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .tag-green { background: #dcfce7; color: #166534; }
+    .tag-blue { background: #dbeafe; color: #1e40af; }
+    .tag-orange { background: #fed7aa; color: #9a3412; }
+    .tag-red { background: #fee2e2; color: #991b1b; }
+    .price-box {
+      background: linear-gradient(135deg, #e3f2fd, #eff6ff);
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 16px 0;
+    }
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px solid #dbeafe;
+    }
+    .price-row:last-child { border-bottom: none; }
+    .price-label { font-size: 15px; color: #1e40af; font-weight: 500; }
+    .price-value { font-size: 18px; color: #0d47a1; font-weight: 700; }
+    .contact-box {
+      background: linear-gradient(135deg, #e3f2fd, #eff6ff);
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+    }
+    .contact-box h3 { color: #0d47a1; margin-bottom: 12px; }
+    .contact-box a.btn {
+      display: inline-block;
+      background: #1565c0;
+      color: white;
+      padding: 10px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: #94a3b8;
+      font-size: 13px;
+      border-top: 1px solid #e2e8f0;
+    }
+    @media (max-width: 600px) {
+      section { padding: 20px 18px; }
+      header h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🎿</div>
+  <h1>Conditions Générales d'Utilisation</h1>
+  <p>Application mobile SkiRide</p>
+  <div class="badge">Dernière mise à jour : Mars 2025 — Droit français applicable</div>
+</header>
+
+<div class="container">
+
+  <!-- TABLE DES MATIÈRES -->
+  <div class="toc">
+    <h2>📋 Sommaire</h2>
+    <ol>
+      <li><a href="#editeur">Éditeur de l'application</a></li>
+      <li><a href="#objet">Objet et acceptation des CGU</a></li>
+      <li><a href="#acces">Accès à l'application</a></li>
+      <li><a href="#compte">Création et gestion du compte</a></li>
+      <li><a href="#abonnements">Abonnements et paiements</a></li>
+      <li><a href="#retractation">Droit de rétractation</a></li>
+      <li><a href="#utilisation">Règles d'utilisation</a></li>
+      <li><a href="#propriete">Propriété intellectuelle</a></li>
+      <li><a href="#donnees">Données personnelles</a></li>
+      <li><a href="#responsabilite">Limitation de responsabilité</a></li>
+      <li><a href="#suspension">Suspension et résiliation</a></li>
+      <li><a href="#modifications">Modifications des CGU</a></li>
+      <li><a href="#droit">Droit applicable et litiges</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </div>
+
+  <!-- 1. ÉDITEUR -->
+  <section id="editeur">
+    <div class="section-header">
+      <div class="section-icon">🏢</div>
+      <h2>1. Éditeur de l'application</h2>
+    </div>
+    <div class="highlight">
+      <strong>Application SkiRide</strong><br>
+      Éditeur : Développeur indépendant<br>
+      Pays : France 🇫🇷<br>
+      Email de contact : <strong>skiride2026@outlook.fr</strong><br>
+      Disponible sur : Apple App Store &amp; Google Play Store
+    </div>
+    <p>SkiRide est une application mobile de suivi d'activité ski, permettant aux utilisateurs de tracker leurs descentes, participer à des défis et accéder à des informations sur les stations de ski des Alpes du Sud.</p>
+  </section>
+
+  <!-- 2. OBJET -->
+  <section id="objet">
+    <div class="section-header">
+      <div class="section-icon">📄</div>
+      <h2>2. Objet et acceptation des CGU</h2>
+    </div>
+    <p>Les présentes Conditions Générales d'Utilisation (ci-après "CGU") ont pour objet de définir les conditions d'accès et d'utilisation de l'application mobile SkiRide (ci-après "l'Application").</p>
+    <p>En téléchargeant, installant ou utilisant l'Application, vous acceptez sans réserve les présentes CGU. Si vous n'acceptez pas ces conditions, vous devez cesser immédiatement d'utiliser l'Application et la désinstaller.</p>
+    <div class="warning">
+      <strong>⚠️ Important :</strong> L'utilisation de l'Application par un mineur de moins de 16 ans nécessite le consentement préalable d'un parent ou tuteur légal. L'abonnement Premium ne peut être souscrit que par une personne majeure ou avec l'accord d'un représentant légal.
+    </div>
+  </section>
+
+  <!-- 3. ACCÈS -->
+  <section id="acces">
+    <div class="section-header">
+      <div class="section-icon">📱</div>
+      <h2>3. Accès à l'application</h2>
+    </div>
+    <h3>3.1 Prérequis techniques</h3>
+    <ul>
+      <li>Appareil iOS (iPhone/iPad) avec iOS 13 minimum, ou appareil Android 8.0 minimum</li>
+      <li>Connexion internet pour la synchronisation des données et le chargement des stations</li>
+      <li>Autorisation de géolocalisation pour le tracker de descentes</li>
+    </ul>
+
+    <h3>3.2 Modes d'accès</h3>
+    <table>
+      <tr>
+        <th>Mode</th>
+        <th>Fonctionnalités</th>
+        <th>Données sauvegardées</th>
+      </tr>
+      <tr>
+        <td><span class="tag tag-green">Invité</span></td>
+        <td>Accès limité, 5 runs max</td>
+        <td>Non — données locales uniquement</td>
+      </tr>
+      <tr>
+        <td><span class="tag tag-blue">Compte gratuit</span></td>
+        <td>5 runs, niveaux 1-5, 3+3 défis</td>
+        <td>Oui — synchronisation cloud</td>
+      </tr>
+      <tr>
+        <td><span class="tag tag-orange">Premium</span></td>
+        <td>Runs illimités, niveaux 1-10, toutes fonctionnalités</td>
+        <td>Oui — synchronisation cloud complète</td>
+      </tr>
+    </table>
+
+    <h3>3.3 Disponibilité</h3>
+    <p>Nous nous efforçons d'assurer la disponibilité de l'Application 24h/24 et 7j/7. Cependant, des interruptions temporaires peuvent survenir pour maintenance, mises à jour ou en cas de force majeure. Nous ne saurions être tenus responsables des interruptions de service.</p>
+  </section>
+
+  <!-- 4. COMPTE -->
+  <section id="compte">
+    <div class="section-header">
+      <div class="section-icon">👤</div>
+      <h2>4. Création et gestion du compte</h2>
+    </div>
+    <h3>4.1 Création du compte</h3>
+    <p>Vous pouvez créer un compte en utilisant :</p>
+    <ul>
+      <li>Une adresse email et un mot de passe</li>
+      <li>Apple Sign-In (iOS uniquement)</li>
+      <li>Le mode invité (sans compte, données temporaires)</li>
+    </ul>
+
+    <h3>4.2 Responsabilités de l'utilisateur</h3>
+    <p>Vous êtes seul responsable :</p>
+    <ul>
+      <li>De la confidentialité de vos identifiants de connexion</li>
+      <li>De toutes les activités effectuées depuis votre compte</li>
+      <li>De l'exactitude des informations fournies lors de l'inscription</li>
+      <li>De notifier immédiatement SkiRide en cas d'utilisation non autorisée de votre compte</li>
+    </ul>
+
+    <h3>4.3 Suppression du compte</h3>
+    <p>Vous pouvez supprimer votre compte à tout moment depuis la section "Profil" de l'Application. La suppression entraîne l'effacement définitif et irréversible de toutes vos données (profil, historique, défis, favoris) dans un délai de 30 jours, sous réserve des obligations légales de conservation.</p>
+
+    <div class="danger">
+      <strong>⚠️ Attention :</strong> La suppression du compte n'entraîne pas automatiquement l'annulation d'un abonnement Premium en cours. Vous devez annuler votre abonnement séparément depuis l'App Store ou Google Play avant de supprimer votre compte.
+    </div>
+  </section>
+
+  <!-- 5. ABONNEMENTS -->
+  <section id="abonnements">
+    <div class="section-header">
+      <div class="section-icon">👑</div>
+      <h2>5. Abonnements et paiements</h2>
+    </div>
+
+    <h3>5.1 Offres disponibles</h3>
+    <div class="price-box">
+      <div class="price-row">
+        <span class="price-label">🆓 Gratuit</span>
+        <span class="price-value">0 €</span>
+      </div>
+      <div class="price-row">
+        <span class="price-label">👑 Premium Mensuel</span>
+        <span class="price-value">2,99 €/mois</span>
+      </div>
+      <div class="price-row">
+        <span class="price-label">👑 Premium Annuel 🎉</span>
+        <span class="price-value">19,99 €/an (= 1,67 €/mois)</span>
+      </div>
+    </div>
+    <p>Les prix sont indiqués toutes taxes comprises (TTC) et peuvent varier selon votre pays de résidence. Le prix définitif applicable est celui affiché dans l'App Store ou Google Play au moment de l'achat.</p>
+
+    <h3>5.2 Modalités de paiement</h3>
+    <p>Les paiements sont traités exclusivement par :</p>
+    <ul>
+      <li><strong>Apple App Store</strong> (iOS) — via votre compte Apple ID</li>
+      <li><strong>Google Play Store</strong> (Android) — via votre compte Google</li>
+    </ul>
+    <p>SkiRide ne collecte et ne stocke jamais vos informations bancaires. Tous les paiements sont gérés de manière sécurisée par Apple ou Google.</p>
+
+    <h3>5.3 Renouvellement automatique</h3>
+    <p>Les abonnements se renouvellent automatiquement à la fin de chaque période (mensuelle ou annuelle), sauf annulation au moins 24 heures avant la date de renouvellement. Le montant de renouvellement vous sera débité sur votre compte App Store ou Google Play.</p>
+
+    <h3>5.4 Gestion et annulation</h3>
+    <p>Vous pouvez gérer ou annuler votre abonnement à tout moment via :</p>
+    <ul>
+      <li><strong>iOS :</strong> Réglages → [Votre nom] → Abonnements</li>
+      <li><strong>Android :</strong> Google Play → Menu → Abonnements</li>
+    </ul>
+    <p>L'annulation prend effet à la fin de la période d'abonnement en cours. Vous conservez l'accès aux fonctionnalités Premium jusqu'à cette date.</p>
+
+    <h3>5.5 Restauration des achats</h3>
+    <p>Si vous changez d'appareil ou réinstallez l'Application, vous pouvez restaurer vos achats précédents via le bouton "Restaurer" présent dans l'écran d'abonnement.</p>
+
+    <div class="highlight">
+      <strong>Essai gratuit :</strong> Si une période d'essai gratuit est proposée, elle ne peut être utilisée qu'une seule fois par compte Apple ID ou Google. À l'issue de la période d'essai, l'abonnement se renouvelle automatiquement au tarif normal sauf annulation préalable.
+    </div>
+  </section>
+
+  <!-- 6. RÉTRACTATION -->
+  <section id="retractation">
+    <div class="section-header">
+      <div class="section-icon">↩️</div>
+      <h2>6. Droit de rétractation</h2>
+    </div>
+    <p>Conformément à l'article L221-18 du Code de la consommation, vous disposez d'un délai de <strong>14 jours calendaires</strong> à compter de la souscription de votre abonnement pour exercer votre droit de rétractation, sans avoir à justifier de motifs.</p>
+
+    <div class="warning">
+      <strong>Exception importante :</strong> Conformément à l'article L221-28 du Code de la consommation, le droit de rétractation ne peut être exercé si vous avez expressément demandé l'exécution immédiate du service (accès aux fonctionnalités Premium dès la souscription) et que le service a commencé à être exécuté. En acceptant nos CGU lors de l'achat, vous reconnaissez renoncer à votre droit de rétractation dès lors que vous avez accédé aux fonctionnalités Premium.
+    </div>
+
+    <h3>Comment exercer votre droit de rétractation</h3>
+    <p>Si vous souhaitez exercer ce droit dans les 14 jours sans avoir utilisé les fonctionnalités Premium, contactez-nous à <strong>skiride2026@outlook.fr</strong> en indiquant :</p>
+    <ul>
+      <li>Votre email de compte SkiRide</li>
+      <li>La date de souscription</li>
+      <li>Le type d'abonnement souscrit</li>
+    </ul>
+    <p>Les remboursements sont traités par Apple ou Google selon leurs politiques respectives. SkiRide ne procède pas directement aux remboursements.</p>
+  </section>
+
+  <!-- 7. UTILISATION -->
+  <section id="utilisation">
+    <div class="section-header">
+      <div class="section-icon">📋</div>
+      <h2>7. Règles d'utilisation</h2>
+    </div>
+    <h3>7.1 Utilisations autorisées</h3>
+    <p>L'Application est destinée à un usage personnel et non commercial. Vous êtes autorisé à :</p>
+    <ul>
+      <li>Tracker vos descentes de ski à des fins personnelles</li>
+      <li>Participer aux défis et consulter les classements</li>
+      <li>Consulter les informations sur les stations de ski</li>
+      <li>Gérer votre profil et vos préférences</li>
+    </ul>
+
+    <h3>7.2 Utilisations interdites</h3>
+    <p>Il est strictement interdit de :</p>
+    <ul>
+      <li>Utiliser l'Application à des fins commerciales sans autorisation écrite</li>
+      <li>Tenter de contourner les limitations du compte gratuit</li>
+      <li>Partager votre compte avec d'autres personnes</li>
+      <li>Reverse-engineer, décompiler ou tenter d'accéder au code source</li>
+      <li>Utiliser des robots, scripts ou tout autre moyen automatisé</li>
+      <li>Publier des contenus illégaux, offensants ou trompeurs</li>
+      <li>Usurper l'identité d'une autre personne</li>
+      <li>Perturber le fonctionnement des serveurs ou réseaux</li>
+    </ul>
+
+    <h3>7.3 Sécurité en montagne</h3>
+    <div class="danger">
+      <strong>⚠️ Avertissement de sécurité important :</strong> SkiRide est une application de suivi et de gamification. Elle ne doit en aucun cas être utilisée comme outil de navigation ou de sécurité en montagne. Le ski comporte des risques inhérents. SkiRide ne peut pas être tenu responsable des accidents, blessures ou dommages survenus lors de la pratique du ski, quelle que soit l'utilisation de l'Application. Respectez toujours les consignes de sécurité des stations et skiez dans les limites de vos capacités.
+    </div>
+
+    <h3>7.4 Exactitude des données</h3>
+    <p>Les informations sur les stations (nombre de pistes, remontées mécaniques, altitudes, etc.) sont fournies à titre indicatif et peuvent ne pas refléter la situation en temps réel. Consultez toujours le site officiel de la station pour des informations actualisées.</p>
+  </section>
+
+  <!-- 8. PROPRIÉTÉ INTELLECTUELLE -->
+  <section id="propriete">
+    <div class="section-header">
+      <div class="section-icon">©️</div>
+      <h2>8. Propriété intellectuelle</h2>
+    </div>
+    <p>L'Application SkiRide, son interface, son design, son logo, ses textes, ses fonctionnalités et son code source sont la propriété exclusive de l'éditeur et sont protégés par le droit de la propriété intellectuelle français et international.</p>
+
+    <h3>8.1 Licence d'utilisation</h3>
+    <p>L'éditeur vous accorde une licence personnelle, non exclusive, non transférable et révocable pour utiliser l'Application conformément aux présentes CGU. Cette licence ne vous confère aucun droit de propriété sur l'Application.</p>
+
+    <h3>8.2 Contenu utilisateur</h3>
+    <p>Les données que vous générez via l'Application (historique de descentes, performances, etc.) vous appartiennent. En utilisant l'Application, vous accordez à SkiRide une licence limitée pour stocker et traiter ces données dans le but de vous fournir le service.</p>
+
+    <h3>8.3 Marques et logos</h3>
+    <p>Le nom "SkiRide" et le logo associé sont des marques de l'éditeur. Toute utilisation non autorisée est strictement interdite.</p>
+  </section>
+
+  <!-- 9. DONNÉES PERSONNELLES -->
+  <section id="donnees">
+    <div class="section-header">
+      <div class="section-icon">🔒</div>
+      <h2>9. Données personnelles</h2>
+    </div>
+    <p>La collecte et le traitement de vos données personnelles sont régis par notre <strong>Politique de Confidentialité</strong>, disponible à l'adresse :</p>
+    <div class="highlight">
+      <strong>🔗 <a href="https://alexandre832.github.io/skiride-privacy/" style="color: #1565c0;">https://alexandre832.github.io/skiride-privacy/</a></strong>
+    </div>
+    <p>La Politique de Confidentialité fait partie intégrante des présentes CGU. En acceptant les CGU, vous acceptez également la Politique de Confidentialité.</p>
+  </section>
+
+  <!-- 10. RESPONSABILITÉ -->
+  <section id="responsabilite">
+    <div class="section-header">
+      <div class="section-icon">⚖️</div>
+      <h2>10. Limitation de responsabilité</h2>
+    </div>
+    <p>Dans toute la mesure permise par la loi applicable, SkiRide ne saurait être tenu responsable :</p>
+    <ul>
+      <li>Des dommages directs ou indirects résultant de l'utilisation ou de l'impossibilité d'utiliser l'Application</li>
+      <li>De la perte de données consécutive à une défaillance technique</li>
+      <li>Des décisions prises sur la base des informations fournies par l'Application</li>
+      <li>Des accidents ou blessures survenus lors de la pratique du ski</li>
+      <li>Des interruptions de service dues à des causes extérieures (pannes réseau, force majeure)</li>
+      <li>Du contenu des sites tiers accessibles via des liens dans l'Application</li>
+    </ul>
+
+    <div class="highlight">
+      <strong>Garantie légale :</strong> Conformément aux articles L217-4 et suivants du Code de la consommation, vous bénéficiez de la garantie légale de conformité pour les contenus numériques achetés. En cas de défaut de conformité, vous pouvez demander la mise en conformité du service, une réduction de prix ou la résolution du contrat.
+    </div>
+  </section>
+
+  <!-- 11. SUSPENSION -->
+  <section id="suspension">
+    <div class="section-header">
+      <div class="section-icon">🚫</div>
+      <h2>11. Suspension et résiliation</h2>
+    </div>
+    <h3>11.1 Par l'utilisateur</h3>
+    <p>Vous pouvez cesser d'utiliser l'Application et supprimer votre compte à tout moment depuis la section "Profil".</p>
+
+    <h3>11.2 Par SkiRide</h3>
+    <p>SkiRide se réserve le droit de suspendre ou résilier votre accès à l'Application, avec ou sans préavis, en cas de :</p>
+    <ul>
+      <li>Violation des présentes CGU</li>
+      <li>Utilisation frauduleuse ou abusive de l'Application</li>
+      <li>Non-paiement des sommes dues</li>
+      <li>Comportement préjudiciable pour d'autres utilisateurs ou pour SkiRide</li>
+    </ul>
+    <p>En cas de résiliation pour manquement grave aux CGU, aucun remboursement de l'abonnement en cours ne sera effectué.</p>
+
+    <h3>11.3 Arrêt du service</h3>
+    <p>SkiRide se réserve le droit d'arrêter l'Application avec un préavis de <strong>30 jours</strong> minimum. En cas d'arrêt définitif du service, les abonnements Premium en cours seront remboursés au prorata temporis.</p>
+  </section>
+
+  <!-- 12. MODIFICATIONS -->
+  <section id="modifications">
+    <div class="section-header">
+      <div class="section-icon">📝</div>
+      <h2>12. Modifications des CGU</h2>
+    </div>
+    <p>SkiRide se réserve le droit de modifier les présentes CGU à tout moment. En cas de modification substantielle :</p>
+    <ul>
+      <li>Vous serez notifié par une notification dans l'Application au moins <strong>15 jours</strong> avant l'entrée en vigueur des nouvelles CGU</li>
+      <li>La date de mise à jour sera modifiée en haut de ce document</li>
+      <li>Votre acceptation explicite pourra être demandée pour les modifications importantes</li>
+    </ul>
+    <p>Si vous n'acceptez pas les nouvelles CGU, vous devez cesser d'utiliser l'Application et supprimer votre compte. L'utilisation continue de l'Application après notification vaut acceptation des nouvelles CGU.</p>
+  </section>
+
+  <!-- 13. DROIT APPLICABLE -->
+  <section id="droit">
+    <div class="section-header">
+      <div class="section-icon">🏛️</div>
+      <h2>13. Droit applicable et résolution des litiges</h2>
+    </div>
+    <p>Les présentes CGU sont régies par le droit français. En cas de litige relatif à l'interprétation ou à l'exécution des présentes CGU, les parties s'engagent à rechercher une solution amiable avant tout recours judiciaire.</p>
+
+    <h3>13.1 Médiation à la consommation</h3>
+    <p>Conformément aux articles L612-1 et suivants du Code de la consommation, vous avez le droit de recourir gratuitement à un médiateur de la consommation en vue de la résolution amiable du litige. Vous pouvez contacter le médiateur via la plateforme européenne de règlement en ligne des litiges :</p>
+    <div class="highlight">
+      <strong>🔗 Plateforme RLL :</strong> <a href="https://ec.europa.eu/consumers/odr" style="color: #1565c0;">https://ec.europa.eu/consumers/odr</a>
+    </div>
+
+    <h3>13.2 Tribunal compétent</h3>
+    <p>À défaut de résolution amiable, tout litige sera soumis aux tribunaux français compétents. Conformément à la législation sur la protection des consommateurs, vous pouvez saisir le tribunal de votre lieu de résidence.</p>
+  </section>
+
+  <!-- 14. CONTACT -->
+  <section id="contact">
+    <div class="section-header">
+      <div class="section-icon">📬</div>
+      <h2>14. Contact</h2>
+    </div>
+    <p>Pour toute question relative aux présentes CGU, à votre abonnement ou à l'Application :</p>
+    <div class="contact-box">
+      <h3>📧 Nous contacter</h3>
+      <p>Pour toute question, réclamation ou exercice de vos droits :</p>
+      <a href="mailto:skiride2026@outlook.fr" class="btn">skiride2026@outlook.fr</a>
+      <p style="margin-top: 14px; font-size: 13px; color: #64748b;">Nous nous engageons à répondre dans un délai de 5 jours ouvrés.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>🎿 <strong>SkiRide</strong> — Conditions Générales d'Utilisation</p>
+  <p style="margin-top: 6px;">Dernière mise à jour : Mars 2025 | Droit français applicable | <a href="https://alexandre832.github.io/skiride-privacy/" style="color: #94a3b8;">Politique de Confidentialité</a></p>
+</footer>
+
+</body>
+</html>
