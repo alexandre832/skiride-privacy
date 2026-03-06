@@ -95,6 +95,15 @@
       font-size: 14px;
       color: #9a3412;
     }
+    .success {
+      background: #f0fdf4;
+      border-left: 4px solid #22c55e;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #166534;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
@@ -146,6 +155,26 @@
       font-weight: 600;
       margin-top: 8px;
     }
+    .delete-box {
+      background: linear-gradient(135deg, #fef2f2, #fff1f2);
+      border: 1px solid #fecaca;
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+      margin-top: 20px;
+    }
+    .delete-box h3 { color: #991b1b; margin-bottom: 12px; }
+    .delete-box a {
+      display: inline-block;
+      background: #dc2626;
+      color: white;
+      padding: 10px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 8px;
+    }
     footer {
       text-align: center;
       padding: 32px 24px;
@@ -165,7 +194,7 @@
   <div class="logo">🎿</div>
   <h1>Politique de Confidentialité</h1>
   <p>Application mobile SkiRide</p>
-  <div class="badge">Dernière mise à jour : Mars 2025 — Conforme RGPD</div>
+  <div class="badge">Dernière mise à jour : Mars 2026 — Conforme RGPD</div>
 </header>
 
 <div class="container">
@@ -183,6 +212,7 @@
       <li><a href="#achats">Abonnements et achats in-app</a></li>
       <li><a href="#mineurs">Protection des mineurs</a></li>
       <li><a href="#droits">Vos droits RGPD</a></li>
+      <li><a href="#suppression">Suppression des données</a></li>
       <li><a href="#securite">Sécurité des données</a></li>
       <li><a href="#cookies">Cookies et traceurs</a></li>
       <li><a href="#transfert">Transfert hors UE</a></li>
@@ -544,11 +574,52 @@
     </ul>
   </section>
 
-  <!-- 10. SÉCURITÉ -->
+  <!-- 10. SUPPRESSION DES DONNÉES ✅ NOUVEAU -->
+  <section id="suppression">
+    <div class="section-header">
+      <div class="section-icon">🗑️</div>
+      <h2>10. Suppression des données</h2>
+    </div>
+    <p>Vous pouvez demander la suppression complète de votre compte et de toutes vos données personnelles à tout moment.</p>
+
+    <h3>Ce qui sera supprimé</h3>
+    <ul>
+      <li>Votre compte utilisateur (email, UID)</li>
+      <li>L'historique de vos runs et descentes</li>
+      <li>Vos préférences et paramètres</li>
+      <li>Toutes les données stockées dans Firebase associées à votre compte</li>
+    </ul>
+
+    <h3>Ce qui ne peut pas être supprimé immédiatement</h3>
+    <ul>
+      <li>Les données de facturation liées à vos abonnements (conservées 10 ans par obligation légale française)</li>
+      <li>Les données anonymisées et agrégées utilisées pour les statistiques</li>
+    </ul>
+
+    <div class="success">
+      <strong>Délai de traitement :</strong> Votre demande sera traitée dans un délai de <strong>30 jours maximum</strong> à compter de la réception de votre demande.
+    </div>
+
+    <h3>Comment demander la suppression</h3>
+    <p>Vous pouvez demander la suppression de votre compte et de vos données de deux façons :</p>
+    <ul>
+      <li><strong>Par email :</strong> envoyez une demande à <strong>skiride2026@outlook.fr</strong> avec l'objet "Suppression de mes données" en précisant l'adresse email associée à votre compte</li>
+      <li><strong>Dans l'application :</strong> via la section Profil → Supprimer mon compte</li>
+    </ul>
+
+    <div class="delete-box">
+      <h3>🗑️ Demander la suppression de mes données</h3>
+      <p>Envoyez votre demande de suppression par email. Précisez l'adresse email de votre compte SkiRide.</p>
+      <a href="mailto:skiride2026@outlook.fr?subject=Suppression%20de%20mes%20données%20SkiRide">skiride2026@outlook.fr</a>
+      <p style="margin-top: 14px; font-size: 13px; color: #64748b;">Traitement sous 30 jours maximum.</p>
+    </div>
+  </section>
+
+  <!-- 11. SÉCURITÉ -->
   <section id="securite">
     <div class="section-header">
       <div class="section-icon">🔒</div>
-      <h2>10. Sécurité des données</h2>
+      <h2>11. Sécurité des données</h2>
     </div>
     <p>Nous mettons en œuvre des mesures techniques et organisationnelles appropriées pour protéger vos données :</p>
     <ul>
@@ -564,11 +635,11 @@
     </div>
   </section>
 
-  <!-- 11. COOKIES -->
+  <!-- 12. COOKIES -->
   <section id="cookies">
     <div class="section-header">
       <div class="section-icon">🍪</div>
-      <h2>11. Cookies et stockage local</h2>
+      <h2>12. Cookies et stockage local</h2>
     </div>
     <p>SkiRide est une application mobile native. Elle n'utilise pas de cookies au sens traditionnel du terme. Cependant, l'application utilise :</p>
     <ul>
@@ -579,11 +650,11 @@
     <p>Ces données sont stockées localement sur votre appareil et ne sont pas partagées avec des tiers à des fins publicitaires.</p>
   </section>
 
-  <!-- 12. TRANSFERT HORS UE -->
+  <!-- 13. TRANSFERT HORS UE -->
   <section id="transfert">
     <div class="section-header">
       <div class="section-icon">🌍</div>
-      <h2>12. Transfert de données hors Union Européenne</h2>
+      <h2>13. Transfert de données hors Union Européenne</h2>
     </div>
     <p>Certains de nos sous-traitants (Google Firebase, RevenueCat, Apple) sont basés aux États-Unis. Ces transferts sont encadrés par :</p>
     <ul>
@@ -594,11 +665,11 @@
     <p>Ces garanties assurent un niveau de protection adéquat de vos données personnelles.</p>
   </section>
 
-  <!-- 13. MODIFICATIONS -->
+  <!-- 14. MODIFICATIONS -->
   <section id="modifications">
     <div class="section-header">
       <div class="section-icon">📝</div>
-      <h2>13. Modifications de cette politique</h2>
+      <h2>14. Modifications de cette politique</h2>
     </div>
     <p>Nous nous réservons le droit de modifier cette politique de confidentialité à tout moment. En cas de modification substantielle :</p>
     <ul>
@@ -609,17 +680,17 @@
     <p>Nous vous encourageons à consulter régulièrement cette page. L'utilisation continue de l'application après notification vaut acceptation des modifications.</p>
   </section>
 
-  <!-- 14. CONTACT -->
+  <!-- 15. CONTACT -->
   <section id="contact">
     <div class="section-header">
       <div class="section-icon">📬</div>
-      <h2>14. Contact et réclamations</h2>
+      <h2>15. Contact et réclamations</h2>
     </div>
     <p>Pour toute question relative à cette politique ou pour exercer vos droits, contactez-nous :</p>
     <div class="contact-box">
       <h3>📧 Nous contacter</h3>
       <p>Pour toute demande concernant vos données personnelles, la suppression de votre compte ou l'exercice de vos droits RGPD :</p>
-      <a href="/cdn-cgi/l/email-protection#0c575a43585e492c49414d454051">skiride2026@outlook.fr</a>
+      <a href="mailto:skiride2026@outlook.fr">skiride2026@outlook.fr</a>
       <p style="margin-top: 14px; font-size: 13px; color: #64748b;">Nous nous engageons à répondre dans un délai de 30 jours maximum.</p>
     </div>
   </section>
@@ -628,4 +699,8 @@
 
 <footer>
   <p>🎿 <strong>SkiRide</strong> — Politique de Confidentialité</p>
-  <p style="margin-top: 6px;">Dernière mise à jour : Mars 2025 | Conforme RGPD (Règlement UE 2016/
+  <p style="margin-top: 6px;">Dernière mise à jour : Mars 2026 | Conforme RGPD (Règlement UE 2016/679)</p>
+</footer>
+
+</body>
+</html>
